@@ -56,10 +56,10 @@ export default async function HomePage() {
 
           <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.04] max-w-5xl">
             {/* I build software that{" "} */}
-            I engineer peoples to build {" "}
+            I engineer people to build their {" "}
             <span className="font-serif italic font-normal text-[#E5A93C]">
               {/* gets work done. */}
-              thier business solutions through Automation.
+              business solutions through Automation.
             </span>
           </h1>
 
