@@ -20,6 +20,8 @@ jobs:
       - run: npm ci
         working-directory: frontend
       - run: npm run build
+        env:
+            NEXT_PUBLIC_FASTAPI_URL: https://mkalemdev-github-io.vercel.app/
         working-directory: frontend
       - uses: actions/upload-pages-artifact@v4
         with:
