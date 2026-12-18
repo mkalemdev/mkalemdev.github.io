@@ -16,7 +16,8 @@ import { Navbar } from "@/components/Navbar";
 import { ProjectShowcase } from "@/components/ProjectShowcase";
 import { fetchPortfolioData } from "@/lib/api";
 
-export const dynamic = "force-dynamic";
+// export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 const SERVICE_ICONS: Record<string, typeof Server> = {
   "backend-api": Server,

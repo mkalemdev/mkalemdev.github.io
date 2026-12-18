@@ -6,18 +6,15 @@ class SocialLink(BaseModel):
     platform: str
     url: str
 
-
 class ServicePillar(BaseModel):
     id: str
     title: str
     summary: str
     capabilities: list[str]
 
-
 class ExpertiseGroup(BaseModel):
     category: str
     skills: list[str]
-
 
 class ProjectCase(BaseModel):
     id: str
@@ -33,7 +30,6 @@ class ProjectCase(BaseModel):
     live_demo_url: str | None = None
     verification_status: str
 
-
 class ExperienceItem(BaseModel):
     role: str
     organization: str
@@ -41,15 +37,12 @@ class ExperienceItem(BaseModel):
     period_status: str
     description: str
 
-
 class TestimonialItem(BaseModel):
     client_handle: str
     country: str
     excerpt: str
     role_or_context: str | None = None
-    source_url: str | None = None
     verification_note: str | None = None
-
 
 class ProfileResponse(BaseModel):
     name: str
@@ -68,7 +61,6 @@ class ProfileResponse(BaseModel):
     fiverr_rating_reported: str
     fiverr_review_count_status: str
 
-
 class ContactInquiryRequest(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True)
 
@@ -79,6 +71,7 @@ class ContactInquiryRequest(BaseModel):
         "Python Automation",
         "Web Scraping & Data Systems",
         "Full-Time / Remote Role",
+        "Web / App Automation"
         "Agency Partnership",
     ]
     budget_range: str | None = Field(default=None, max_length=120)
